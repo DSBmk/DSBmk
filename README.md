@@ -1,16 +1,29 @@
-## Hi there 👋
+# Даулетжан
+---
+**Аналитик данных (Data Analyst)**
+Специалист по анализу данных с опытом исследовательской, продуктовой и бизнес-аналитики. Работал с данными в проектах, связанных со стартапами, предпринимательством, рынком труда и цифровыми сервисами, используя SQL, Python, BI-инструменты и статистический анализ.
 
-<!--
-**DSBmk/DSBmk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Проекты
+---
+* Учебное портфолио: practicum_projects
 
-Here are some ideas to get you started:
+## Навыки
+---
+* **Программирование и запросы**: Python, SQL
+* **Анализ данных**: pandas, NumPy, SciPy, исследовательский анализ данных (EDA), статистический анализ, A/B тестирование
+* **BI и визуализация**: Power BI, Yandex DataLens, Matplotlib, Seaborn, построение дашбордов
+* **Продуктовая аналитика**: продуктовые метрики (DAU, MAU, Retention Rate, LTV, Conversion Rate), продуктовый анализ
+* **Базы данных**: PostgreSQL, DBeaver
+* **Инструменты**: Jupyter Notebook, MS Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Образование
+---
+* Курс «Аналитик данных», Яндекс Практикум
+* Курс «Fullstack» с фокусом на backend-логике, Tech Orda
+* Курс «Computer Science», nFactorial
+
+## Контакты
+---
+Почта: dsbaimukhanov@gmail.com 
+[Telegram](https://t.me/dsbaimukhanov)
+
