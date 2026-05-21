@@ -6,7 +6,7 @@
 
 ## Проекты
 
-* Учебное портфолио: practicum_projects
+* [Учебное портфолио: practicum_projects](https://github.com/DSBmk/-practicum_projects/tree/main)
 
 ## Навыки
 
