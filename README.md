@@ -25,7 +25,6 @@
 
 ## Контакты
 
-Почта: dsbaimukhanov@gmail.com 
-
+Почта: dsbaimukhanov@gmail.com  
 [Telegram](https://t.me/dsbaimukhanov)
 
