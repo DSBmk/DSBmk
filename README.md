@@ -8,6 +8,7 @@
 
 * [Учебное портфолио: practicum_projects](https://github.com/DSBmk/practicum_projects/tree/main)
 * [Исследовательское портфолио: startup_research](https://github.com/DSBmk/startup-research)
+* Дашборды: [Ключевые бизнес-метрики сервиса доставки еды](https://datalens.yandex/vlpo7y42t0o6f), [Аналитика рынка недвижимости](https://datalens.ru/adejszohwetyv).
 
 ## Навыки
 
