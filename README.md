@@ -7,6 +7,7 @@
 ## Проекты
 
 * [Учебное портфолио: practicum_projects](https://github.com/DSBmk/practicum_projects/tree/main)
+* [Исследовательское портфолио: startup_research](https://github.com/DSBmk/startup-research)
 
 ## Навыки
 
